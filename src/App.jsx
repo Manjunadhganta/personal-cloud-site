@@ -83,7 +83,7 @@ const App = () => {
                             </a>
 
                             <a
-                                href="https://www.linkedin.com/posts/your-post-link"
+                                href="https://www.linkedin.com/posts/manjunadh-reddy-ganta-94917b24b_homelabbing-always-fascinated-me-from-a-ugcPost-7477394871243407360-K4-y/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD3IgokBFHcIJ6MScBsFPOsdNmjnO0QCoTI"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="border border-neutral-300 hover:bg-neutral-100 text-neutral-800 px-6 py-3 rounded-full text-sm font-medium text-center transition"
